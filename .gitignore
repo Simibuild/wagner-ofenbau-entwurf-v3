@@ -1,3 +1,5 @@
 images/original/
 .DS_Store
 video/quelle/
+_werkzeug/
+.claude/

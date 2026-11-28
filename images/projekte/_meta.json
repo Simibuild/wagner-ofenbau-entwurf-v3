@@ -1,0 +1,386 @@
+{
+ "kaminofen-wohnraum-1": {
+  "cat": "kamin",
+  "cap": "Kaminofen im offenen Wohnraum",
+  "w": 1500,
+  "h": 995
+ },
+ "kaminofen-wohnraum-2": {
+  "cat": "kamin",
+  "cap": "Kaminofen im Wohnbereich",
+  "w": 1500,
+  "h": 995
+ },
+ "kaminofen-attika-x-board": {
+  "cat": "kamin",
+  "cap": "Kaminofen Attika X-Board",
+  "w": 1537,
+  "h": 1200
+ },
+ "kaminofen-attika-rina": {
+  "cat": "kamin",
+  "cap": "Kaminofen Attika Rina",
+  "w": 1755,
+  "h": 1200
+ },
+ "kaminofen-attika-coluna": {
+  "cat": "kamin",
+  "cap": "Kaminofen Attika Coluna",
+  "w": 1600,
+  "h": 1200
+ },
+ "kaminofen-attika-juno": {
+  "cat": "kamin",
+  "cap": "Kaminofen Attika Juno",
+  "w": 1200,
+  "h": 1200
+ },
+ "kaminofen-attika-pilar": {
+  "cat": "kamin",
+  "cap": "Kaminofen Attika Pilar",
+  "w": 1800,
+  "h": 1174
+ },
+ "kaminofen-attika-art": {
+  "cat": "kamin",
+  "cap": "Kaminofen Attika Art",
+  "w": 1420,
+  "h": 1800
+ },
+ "grundofen-01": {
+  "cat": "grund",
+  "cap": "Grundofen als Raumteiler im Wohnbereich",
+  "w": 1024,
+  "h": 768
+ },
+ "grundofen-02": {
+  "cat": "grund",
+  "cap": "Grundofen im Wohnbereich",
+  "w": 1024,
+  "h": 768
+ },
+ "grundofen-03": {
+  "cat": "grund",
+  "cap": "Grundofen im Wohnraum mit Wintergarten",
+  "w": 1800,
+  "h": 1350
+ },
+ "grundofen-04": {
+  "cat": "grund",
+  "cap": "Grundofen im Wohnraum am Abend",
+  "w": 1800,
+  "h": 1350
+ },
+ "grundofen-05": {
+  "cat": "grund",
+  "cap": "Grundofen aus Stampflehm",
+  "w": 800,
+  "h": 591
+ },
+ "grundofen-06": {
+  "cat": "grund",
+  "cap": "Grundofen aus Stampflehm im offenen Raum",
+  "w": 1024,
+  "h": 851
+ },
+ "grundofen-07": {
+  "cat": "grund",
+  "cap": "Kachelgrundofen, Ansicht Essbereich",
+  "w": 1024,
+  "h": 680
+ },
+ "grundofen-08": {
+  "cat": "grund",
+  "cap": "Kachelgrundofen, Ansicht Wohnbereich",
+  "w": 1024,
+  "h": 680
+ },
+ "grundofen-09": {
+  "cat": "grund",
+  "cap": "Grundofen mit Backfach, Ansicht Essbereich",
+  "w": 1024,
+  "h": 680
+ },
+ "grundofen-10": {
+  "cat": "grund",
+  "cap": "Grundofen mit Sitzbank, Ansicht Wohnbereich",
+  "w": 1024,
+  "h": 680
+ },
+ "grundofen-11-umsetzung": {
+  "cat": "grund",
+  "cap": "Grundofen nach der Fertigstellung",
+  "w": 844,
+  "h": 1125
+ },
+ "grundofen-11-entwurf": {
+  "cat": "entwurf",
+  "cap": "Fotorealistischer Entwurf des Grundofens",
+  "w": 1500,
+  "h": 1062
+ },
+ "grundofen-tunnel-essen": {
+  "cat": "wasser",
+  "cap": "Tunnelofen mit Durchblick, Ansicht Essbereich",
+  "w": 1800,
+  "h": 1200
+ },
+ "grundofen-tunnel-wohnen": {
+  "cat": "wasser",
+  "cap": "Tunnelofen mit Durchblick, Ansicht Wohnbereich",
+  "w": 1800,
+  "h": 1200
+ },
+ "grundofen-a-01": {
+  "cat": "wasser",
+  "cap": "Grundofen im Wohnbereich",
+  "w": 1800,
+  "h": 1013
+ },
+ "grundofen-a-02": {
+  "cat": "wasser",
+  "cap": "Grundofen, Ansicht Essbereich",
+  "w": 1800,
+  "h": 1013
+ },
+ "grundofen-a-03": {
+  "cat": "wasser",
+  "cap": "Grundofen mit Sitzbank",
+  "w": 1800,
+  "h": 1198
+ },
+ "grundofen-a-04": {
+  "cat": "wasser",
+  "cap": "Grundofen zwischen Wohnen und Essen",
+  "w": 1490,
+  "h": 991
+ },
+ "grundofen-a-05": {
+  "cat": "wasser",
+  "cap": "Grundofen mit Sitzbank im Wohnbereich",
+  "w": 1800,
+  "h": 1350
+ },
+ "grundofen-a-06": {
+  "cat": "wasser",
+  "cap": "Grundofen, Ansicht Diele",
+  "w": 1800,
+  "h": 1350
+ },
+ "grundofen-a-07": {
+  "cat": "wasser",
+  "cap": "Grundofen als Raumteiler",
+  "w": 1490,
+  "h": 991
+ },
+ "grundofen-a-08": {
+  "cat": "wasser",
+  "cap": "Grundofen, Ansicht Essbereich",
+  "w": 748,
+  "h": 1125
+ },
+ "grundofen-k-01": {
+  "cat": "wasser",
+  "cap": "Grundofen mit Kesseltechnik im Wohnbereich",
+  "w": 1800,
+  "h": 1198
+ },
+ "grundofen-k-02": {
+  "cat": "wasser",
+  "cap": "Grundofen mit Kesseltechnik, Ansicht Treppenhaus",
+  "w": 1490,
+  "h": 991
+ },
+ "grundofen-k-03": {
+  "cat": "wasser",
+  "cap": "Grundofen mit Kesseltechnik im Wohnbereich",
+  "w": 1800,
+  "h": 1198
+ },
+ "grundofen-k-04": {
+  "cat": "wasser",
+  "cap": "Grundofen mit Kesseltechnik, Ansicht Diele",
+  "w": 1800,
+  "h": 1198
+ },
+ "heizkamin-01": {
+  "cat": "heiz",
+  "cap": "Heizkamin mit Holzlege vor Natursteinwand",
+  "w": 1800,
+  "h": 1193
+ },
+ "heizkamin-02": {
+  "cat": "heiz",
+  "cap": "Heizkamin als Raumteiler",
+  "w": 1800,
+  "h": 1200
+ },
+ "heizkamin-03": {
+  "cat": "heiz",
+  "cap": "Runder Heizkamin mit Sitzbank",
+  "w": 1800,
+  "h": 1198
+ },
+ "heizkamin-04": {
+  "cat": "heiz",
+  "cap": "Heizkamin mit geschwungener Form",
+  "w": 1800,
+  "h": 1198
+ },
+ "heizkamin-05": {
+  "cat": "heiz",
+  "cap": "Heizkamin mit Holzlege",
+  "w": 1198,
+  "h": 1800
+ },
+ "heizkamin-06": {
+  "cat": "heiz",
+  "cap": "Heizkamin mit Holznischen",
+  "w": 1024,
+  "h": 680
+ },
+ "heizkamin-07": {
+  "cat": "heiz",
+  "cap": "Heizkamin mit Holznischen am Abend",
+  "w": 1024,
+  "h": 680
+ },
+ "heizkamin-08": {
+  "cat": "heiz",
+  "cap": "Heizkamin mit Durchblick",
+  "w": 1601,
+  "h": 1123
+ },
+ "heizkamin-09": {
+  "cat": "heiz",
+  "cap": "Heizkamin im Wohnbereich",
+  "w": 1592,
+  "h": 1122
+ },
+ "heizkamin-10": {
+  "cat": "heiz",
+  "cap": "Heizkamin zwischen Wohnen und Essen",
+  "w": 1593,
+  "h": 1121
+ },
+ "heizkamin-11": {
+  "cat": "heiz",
+  "cap": "Eckheizkamin frei im Raum",
+  "w": 1290,
+  "h": 1800
+ },
+ "heizkamin-12": {
+  "cat": "heiz",
+  "cap": "Eckheizkamin mit Podest",
+  "w": 1187,
+  "h": 1800
+ },
+ "heizkamin-13": {
+  "cat": "heiz",
+  "cap": "Heizkamin mit blauen Kacheln",
+  "w": 454,
+  "h": 683
+ },
+ "heizkamin-14": {
+  "cat": "heiz",
+  "cap": "Heizkamin mit blauen Kacheln, Nahansicht",
+  "w": 452,
+  "h": 680
+ },
+ "heizkamin-15": {
+  "cat": "heiz",
+  "cap": "Runder Heizkamin mit Holzfach",
+  "w": 478,
+  "h": 720
+ },
+ "heizkamin-16": {
+  "cat": "heiz",
+  "cap": "Runder Heizkamin, Seitenansicht",
+  "w": 478,
+  "h": 720
+ },
+ "heizkamin-17": {
+  "cat": "heiz",
+  "cap": "Runder Heizkamin mit Feuer",
+  "w": 478,
+  "h": 720
+ },
+ "backofen-garten-1": {
+  "cat": "back",
+  "cap": "Grill und Backofen in der Gartenmauer",
+  "w": 1800,
+  "h": 1198
+ },
+ "backofen-garten-2": {
+  "cat": "back",
+  "cap": "Grill und Backofen am Abend",
+  "w": 1800,
+  "h": 1198
+ },
+ "backofen-garten-3": {
+  "cat": "back",
+  "cap": "Grill und Backofen im Winter",
+  "w": 1800,
+  "h": 1198
+ },
+ "aussenkueche-1": {
+  "cat": "back",
+  "cap": "Außenküche mit Grill und Backofen",
+  "w": 1800,
+  "h": 1350
+ },
+ "aussenkueche-2": {
+  "cat": "back",
+  "cap": "Außenküche mit Feuerstelle und Backofen",
+  "w": 1201,
+  "h": 798
+ },
+ "grill-garten": {
+  "cat": "back",
+  "cap": "Gemauerter Grill im Garten",
+  "w": 1800,
+  "h": 1350
+ },
+ "backofen-gastronomie": {
+  "cat": "back",
+  "cap": "Backofen in der Gastronomie",
+  "w": 1800,
+  "h": 1198
+ },
+ "ofen-sitzbank": {
+  "cat": "back",
+  "cap": "Ofen mit Sitzbank",
+  "w": 1500,
+  "h": 1125
+ },
+ "ofen-kueche": {
+  "cat": "back",
+  "cap": "Ofen in der Küche",
+  "w": 732,
+  "h": 1125
+ },
+ "bad-1": {
+  "cat": "bad",
+  "cap": "Badplanung mit bodengleicher Dusche",
+  "w": 1800,
+  "h": 1276
+ },
+ "bad-2": {
+  "cat": "bad",
+  "cap": "Badplanung mit Waschtisch und WC",
+  "w": 1800,
+  "h": 1275
+ },
+ "heizungsraum": {
+  "cat": "heizung",
+  "cap": "Heizungsraum mit Pufferspeicher",
+  "w": 1440,
+  "h": 950
+ },
+ "team-ofen": {
+  "cat": "team",
+  "cap": "Unser Betrieb im Ausstellungsraum",
+  "w": 1800,
+  "h": 1201
+ }
+}
