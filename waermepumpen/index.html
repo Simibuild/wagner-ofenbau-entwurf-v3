@@ -473,10 +473,19 @@ if (ofenSec && ofenCanvas) {
   const N = 150;
   const frames = new Array(N);
   let current = 0, target = 0;
+  // Grosse Bildschirme bekommen die Einzelbilder in voller Videoaufloesung
+  const pxW = ofenCanvas.clientWidth * Math.min(window.devicePixelRatio || 1, 2);
+  const dir = (pxW > 900 && ofenSec.dataset.framesHd) ? ofenSec.dataset.framesHd : ofenSec.dataset.frames;
   for (let i = 0; i < N; i++) {
     const im = new Image();
-    im.onload = () => { frames[i] = im; if (i === Math.round(current)) draw(); };
-    im.src = ofenSec.dataset.frames + 'f_' + String(i + 1).padStart(3, '0') + '.jpg';
+    im.decoding = 'async';
+    im.onload = () => { frames[i] = im; if (Math.abs(i - current) < 2) draw(); };
+    im.src = dir + 'f_' + String(i + 1).padStart(3, '0') + '.jpg?v=2k';
+  }
+  function near(k) {
+    if (frames[k]) return frames[k];
+    for (let j = k; j >= 0; j--) if (frames[j]) return frames[j];
+    return null;
   }
   function size() {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -485,15 +494,24 @@ if (ofenSec && ofenCanvas) {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     draw();
   }
-  function draw() {
-    let img = frames[Math.round(current)];
-    if (!img) { for (let k = Math.round(current); k >= 0; k--) { if (frames[k]) { img = frames[k]; break; } } }
-    if (!img) return;
+  function paint(img, alpha) {
     const w = ofenCanvas.clientWidth, h = ofenCanvas.clientHeight;
     const s = Math.max(w / img.width, h / img.height);
     const dw = img.width * s, dh = img.height * s;
-    ctx.clearRect(0, 0, w, h);
+    ctx.globalAlpha = alpha;
     ctx.drawImage(img, (w - dw) / 2, (h - dh) / 2, dw, dh);
+  }
+  // Weiche Ueberblendung zwischen zwei Nachbarbildern statt hartem Wechsel
+  function draw() {
+    const a = Math.floor(current), f = current - a;
+    const imgA = near(a);
+    if (!imgA) return;
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    paint(imgA, 1);
+    const imgB = a + 1 < N ? frames[a + 1] : null;
+    if (imgB && f > 0.02) paint(imgB, f);
+    ctx.globalAlpha = 1;
   }
   function ofenScroll() {
     const r = ofenSec.getBoundingClientRect();
