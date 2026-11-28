@@ -88,6 +88,23 @@ details[open] .chev{transform:rotate(180deg)}
 #lb{opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s}
 #lb.on{opacity:1;visibility:visible}
 #lb img{transition:opacity .25s ease}
+.ill{color:#01263A}
+.ill .fl{transform-box:fill-box;transform-origin:50% 100%;animation:flick 1.6s ease-in-out infinite}
+.ill .fl.b{animation-duration:1.2s;animation-delay:-.4s}.ill .fl.c{animation-duration:2s;animation-delay:-.9s}
+@keyframes flick{0%,100%{transform:scale(1,1)}30%{transform:scale(.92,1.14)}60%{transform:scale(1.05,.9)}}
+.ill .glow{animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.25}50%{opacity:.55}}
+.ill .smoke{stroke-dasharray:4 7;animation:smoke 3.4s linear infinite}
+.ill .smoke.b{animation-delay:-1.7s}
+@keyframes smoke{0%{transform:translateY(8px);opacity:0}25%{opacity:.6}100%{transform:translateY(-26px);opacity:0}}
+.ill .heat{animation:heat 3s ease-in-out infinite}
+.ill .heat.b{animation-delay:-1s}.ill .heat.c{animation-delay:-2s}
+@keyframes heat{0%{transform:translateY(10px);opacity:0}30%{opacity:.8}100%{transform:translateY(-22px);opacity:0}}
+.ill .flow{stroke-dasharray:6 8;animation:flow 1.4s linear infinite}
+.ill .flow.back{animation-direction:reverse}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.ill .lvl{animation:lvl 4s ease-in-out infinite}
+@keyframes lvl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion: reduce){
   *{animation:none!important;transition:none!important}
   .reveal,[data-stagger]>*{opacity:1;transform:none}
@@ -96,7 +113,7 @@ details[open] .chev{transform:rotate(180deg)}
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Ofenbau Wagner","alternateName":"Wagner GmbH","telephone":"+49 7147 12616","email":"wagner-ofenbau@gmx.de","url":"https://wagner-ofenbau.de/","address":{"@type":"PostalAddress","streetAddress":"Metterzimmerer Straße 36","postalCode":"74343","addressLocality":"Sachsenheim","addressCountry":"DE"},"areaServed":["Ludwigsburg","Heilbronn","Pforzheim","Eppingen","Stuttgart"],"description":"Meisterbetrieb für Ofenbau: Kaminöfen, Grundöfen, Heizkamine, Öfen mit Wassertechnik, Backöfen, Herde, Pelletöfen, Schornsteine und Außenküchen."}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Ofenbau Wagner","alternateName":"Wagner GmbH","telephone":"+49 177 2513759","email":"wagner-ofenbau@gmx.de","url":"https://wagner-ofenbau.de/","address":{"@type":"PostalAddress","streetAddress":"Metterzimmerer Straße 36","postalCode":"74343","addressLocality":"Sachsenheim","addressCountry":"DE"},"areaServed":["Ludwigsburg","Heilbronn","Pforzheim","Eppingen","Stuttgart"],"description":"Meisterbetrieb für Ofenbau: Kaminöfen, Grundöfen, Heizkamine, Öfen mit Wassertechnik, Backöfen, Herde, Pelletöfen, Schornsteine und Außenküchen."}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie läuft die Beratung ab?","acceptedAnswer":{"@type":"Answer","text":"Wir kommen zu Ihnen nach Hause oder Sie besuchen uns in unseren Räumen. Grundrisse, Ihre Ideen und Vorschläge sind die Grundlage. Fotorealistische Entwürfe am Computer zeigen Ihnen den Ofen im Raum."}},{"@type":"Question","name":"Brauche ich einen Schornstein für einen Ofen?","acceptedAnswer":{"@type":"Answer","text":"Holzkamine und Gaskamine benötigen ein Kaminrohr. Ohne Kaminschacht kommen zum Beispiel Bioethanolkamine in Frage, die frei im Raum stehen. Welche Lösung zu Ihrem Haus passt, klären wir in der Beratung."}},{"@type":"Question","name":"Kann ein Ofen meine Zentralheizung unterstützen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Ein Ofen mit Wassertechnik gibt seine Wärme über einen Wärmetauscher an einen Pufferspeicher ab und erzeugt Warmwasser für den Heizkreislauf. Auch Heizkamine, Kaminöfen, Pelletöfen und Herde lassen sich einbinden."}},{"@type":"Question","name":"Bekomme ich ein Angebot, bevor gebaut wird?","acceptedAnswer":{"@type":"Answer","text":"Ja. Vor dem Setzen des Ofens erhalten Sie ein detailliertes Angebot, über das sich reden lässt. Der Startschuss ist bis dahin noch nicht gefallen."}}]}
@@ -143,7 +160,7 @@ details[open] .chev{transform:rotate(180deg)}
       <a href="kontakt/" class="ul">Kontakt</a>
     </nav>
     <div class="hidden lg:flex items-center gap-3">
-      <a href="tel:+49714712616" class="btn inline-flex items-center gap-2 rounded-full border-2 border-navy/15 text-navy font-bold px-4 py-2.5 hover:border-teal hover:text-teal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 07147 12616</a>
+      <a href="tel:+491772513759" class="btn inline-flex items-center gap-2 whitespace-nowrap rounded-full border-2 border-navy/15 text-navy font-bold px-4 py-2.5 hover:border-teal hover:text-teal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 0177 25 13 75 9</a>
       <a href="kontakt/" class="btn inline-flex items-center gap-2 rounded-full bg-teal text-white font-bold px-5 py-3 hover:bg-navy">Anfrage stellen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
     <button id="menu-btn" class="lg:hidden p-2 -mr-2 text-navy" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
@@ -157,13 +174,12 @@ details[open] .chev{transform:rotate(180deg)}
     <a href="partner/" class="block py-4 text-lg border-b border-slate-100">Partner</a>
     <a href="kontakt/" class="block py-4 text-lg border-b border-slate-100">Kontakt</a>
     <div class="grid grid-cols-2 gap-3 mt-5">
-      <a href="tel:+49714712616" class="text-center bg-teal text-white rounded-full py-3">Büro anrufen</a>
-      <a href="tel:+491772513759" class="text-center border-2 border-navy text-navy rounded-full py-3">Handy anrufen</a>
+      <a href="tel:+491772513759" class="col-span-2 text-center bg-teal text-white rounded-full py-3">Handy anrufen</a>
     </div>
   </div>
 </header>
 <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-2 bg-white/95 border-t border-slate-200 p-2 gap-2">
-  <a href="tel:+49714712616" class="flex items-center justify-center gap-2 rounded-full bg-navy text-white font-bold py-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Anrufen</a>
+  <a href="tel:+491772513759" class="flex items-center justify-center gap-2 rounded-full bg-navy text-white font-bold py-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Anrufen</a>
   <a href="kontakt/" class="flex items-center justify-center gap-2 rounded-full bg-teal text-white font-bold py-3">Anfrage stellen</a>
 </div>
 <main>
@@ -174,20 +190,18 @@ details[open] .chev{transform:rotate(180deg)}
     <div data-speed="0.15" class="absolute inset-0"><div data-slides class="absolute inset-0"><img src="images/projekte/heizkamin-01.jpg" alt="Heizkamin mit Holzfeuer, gebaut von Ofenbau Wagner" class="slide kb absolute inset-0 w-full h-full object-cover on" fetchpriority=high><img src="images/projekte/grundofen-04.jpg" alt="Grundofen im Wohnraum am Abend" class="slide kb absolute inset-0 w-full h-full object-cover" loading=lazy><img src="images/projekte/grundofen-tunnel-essen.jpg" alt="Tunnelofen mit Durchblick, Ansicht Essbereich" class="slide kb absolute inset-0 w-full h-full object-cover" loading=lazy><img src="images/projekte/grundofen-01.jpg" alt="Grundofen als Raumteiler im Wohnbereich" class="slide kb absolute inset-0 w-full h-full object-cover" loading=lazy></div></div>
     <div class="absolute inset-0 bg-gradient-to-t from-navy/40 via-transparent to-transparent"></div>
     <div class="absolute inset-0 overflow-hidden pointer-events-none" data-embers="18" aria-hidden="true"></div>
-    <div class="hidden md:block absolute left-6 bottom-8 float"><div class="rounded-2xl bg-white/95 px-5 py-4 shadow-2xl">
-      <p class="text-amber-400 text-lg leading-none" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</p><p class="mt-1 font-extrabold text-navy">5,0 bei Google</p><p class="text-xs text-steel">aus 29 Rezensionen</p></div></div>
-    <div class="hidden md:block absolute right-6 top-36 float d2"><div class="rounded-2xl bg-navy/90 text-white px-5 py-4 shadow-2xl flex items-center gap-3"><span class="text-teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22c4 0 7-2.8 7-7 0-4.5-3.5-7-4.5-11-2 2-3 4-3 6-1-1-2-2-2.5-3.5C7 9 5 11.5 5 15c0 4.2 3 7 7 7z"/></svg></span><span><span class="block font-extrabold">Meisterbetrieb</span><span class="block text-xs text-white/70">Ofenbau und Heizungsbau</span></span></div></div>
+    
   </div>
-  <div class="order-2 lg:order-none relative max-w-7xl mx-auto px-4 lg:px-6 w-full lg:min-h-[100svh] flex items-center pt-8 pb-14 lg:pt-32 lg:pb-16">
+  <div class="order-2 lg:order-none relative max-w-7xl mx-auto px-4 lg:px-6 w-full lg:min-h-[100svh] flex items-center pt-8 pb-14 lg:pt-48 lg:pb-16">
     <div class="lg:w-[46%] lg:pr-6">
       <h1 class="text-[2.3rem] leading-[1.08] md:text-5xl 2xl:text-6xl font-black text-navy tracking-tight"><span class="w" style="animation-delay:0.00s">Ofenbau</span> <span class="w" style="animation-delay:0.07s">Meisterbetrieb</span> <span class="w" style="animation-delay:0.14s">in</span> <span class="w" style="animation-delay:0.21s">Sachsenheim:</span> <span class="w" style="animation-delay:0.28s">Kaminöfen,</span> <span class="w" style="animation-delay:0.35s">Grundöfen</span> <span class="w" style="animation-delay:0.42s">und</span> <span class="w" style="animation-delay:0.49s">Heizkamine</span></h1>
       <p class="reveal mt-6 text-lg leading-relaxed text-ink/85 max-w-xl">Wir beraten Sie zu Ihrem Ofen, planen Ihren Wunschofen mit Sinn und Gespür für Ihren persönlichen Stil und bauen ihn bei Ihnen ein. Beratung, Planung, Gestaltung und Ausführung alles aus einer Hand.</p>
-      <div class="reveal mt-9 flex flex-wrap gap-3"><a href="kontakt/" class="btn inline-flex items-center gap-2 rounded-full bg-teal text-white font-bold px-7 py-4 hover:bg-navy ">Beratung anfragen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="tel:+49714712616" class="btn inline-flex items-center gap-2 rounded-full border-2 border-navy/20 text-navy hover:border-navy hover:bg-navy hover:text-white font-bold px-7 py-4"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 07147 12616</a></div>
-      <ul data-stagger class="mt-8 flex flex-wrap gap-2.5"><li class="inline-flex items-center gap-2 rounded-full bg-white border border-slate-200 px-4 py-2 text-sm font-semibold text-navy shadow-sm"><span class="text-teal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Meisterbetrieb</li><li class="inline-flex items-center gap-2 rounded-full bg-white border border-slate-200 px-4 py-2 text-sm font-semibold text-navy shadow-sm"><span class="text-teal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>5,0 Sterne bei Google</li><li class="inline-flex items-center gap-2 rounded-full bg-white border border-slate-200 px-4 py-2 text-sm font-semibold text-navy shadow-sm"><span class="text-teal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Alles aus einer Hand</li></ul>
-      <p class="reveal mt-8 flex items-start gap-2 text-sm text-steel font-medium"><span class="text-teal mt-0.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Für Sie im Großraum Ludwigsburg, Heilbronn, Pforzheim, Eppingen und Stuttgart</p>
+      <div class="reveal mt-9 flex flex-wrap gap-3"><a href="kontakt/" class="btn inline-flex items-center gap-2 rounded-full bg-teal text-white font-bold px-7 py-4 hover:bg-navy ">Beratung anfragen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="tel:+491772513759" class="btn inline-flex items-center gap-2 rounded-full border-2 border-navy/20 text-navy hover:border-navy hover:bg-navy hover:text-white font-bold px-7 py-4"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 0177 25 13 75 9</a></div>
+      
+      
     </div>
   </div>
-  <a href="#inhalt" class="hidden lg:flex absolute bottom-8 left-[24%] -translate-x-1/2 flex-col items-center gap-2 text-navy/60 text-xs font-semibold z-10" aria-label="Nach unten scrollen"><span class="cue w-7 h-11 rounded-full border-2 border-navy/30 flex justify-center pt-2"><span class="w-1.5 h-2.5 rounded-full bg-teal"></span></span></a>
+  
 </section>
 <div id="inhalt"></div>
 <section id="ofen-show" data-video="video/ofen-scrub.mp4?v=3" data-video-hd="video/ofen-scrub-hd.mp4?v=3" class="relative bg-navy" style="height:300vh">
@@ -237,7 +251,18 @@ details[open] .chev{transform:rotate(180deg)}
         <h3 class="relative text-3xl md:text-5xl font-black text-navy tracking-tight">Kaminöfen</h3>
         <p class="mt-5 text-lg md:text-xl leading-relaxed text-ink/85">Ist es Ihr Wunsch, einen Kamin einbauen zu lassen? Wir helfen Ihnen kompetent und professionell mit individuellen Lösungen.</p>
         <ul class="mt-6 space-y-3 text-lg text-navy font-semibold"><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Beratung, detailliertes Angebot und Einbau</li><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Zum Schluss legen wir gemeinsam das erste Feuer</li></ul>
-        <a href="kaminoefen/" class="btn mt-8 inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal">Mehr zu Kaminöfen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <div class="mt-8 flex items-end justify-between gap-6">
+          <a href="kaminoefen/" class="btn inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal shrink-0">Mehr zu Kaminöfen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <div class="ill w-32 md:w-44 xl:w-56 shrink-0 -mb-2 pointer-events-none" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path class="smoke" d="M100 30c-6-6 6-10 0-16" stroke="#607D8B"/><path class="smoke b" d="M106 32c-6-6 6-10 0-16" stroke="#607D8B"/>
+  <rect x="90" y="34" width="20" height="30" rx="3"/>
+  <rect x="58" y="64" width="84" height="102" rx="12" fill="#F3EFE9"/>
+  <rect x="70" y="80" width="60" height="54" rx="6" fill="#01263A"/>
+  <ellipse class="glow" cx="100" cy="122" rx="26" ry="12" fill="#ff8a3d" stroke="none"/>
+  <g stroke="none"><path class="fl" d="M98 132c-7-9 2-16 0-25 9 8 12 15 7 25z" fill="#ff8a3d"/><path class="fl b" d="M110 132c-5-7 1-12 0-19 7 6 9 12 5 19z" fill="#ffb347"/><path class="fl c" d="M89 132c-4-6 1-10 0-15 6 5 7 10 4 15z" fill="#ffd27a"/></g>
+  <path d="M74 148h52M66 166v12M134 166v12"/>
+</svg></div>
+        </div>
       </div>
     </div>
     <div class="grid gap-10 lg:grid-cols-2 lg:gap-20 items-center">
@@ -249,7 +274,18 @@ details[open] .chev{transform:rotate(180deg)}
         <h3 class="relative text-3xl md:text-5xl font-black text-navy tracking-tight">Grundöfen</h3>
         <p class="mt-5 text-lg md:text-xl leading-relaxed text-ink/85">Ein Grundofen speichert die Wärme im Schamott, Lehm oder Feuerbeton und gibt sie über viele Stunden gleichmäßig ab.</p>
         <ul class="mt-6 space-y-3 text-lg text-navy font-semibold"><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Wärme bis zu 12 Stunden oder länger</li><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Ideal für Niedrigenergiehäuser</li></ul>
-        <a href="grundoefen/" class="btn mt-8 inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal">Mehr zu Grundöfen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <div class="mt-8 flex items-end justify-between gap-6">
+          <a href="grundoefen/" class="btn inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal shrink-0">Mehr zu Grundöfen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <div class="ill w-32 md:w-44 xl:w-56 shrink-0 -mb-2 pointer-events-none" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path class="heat" d="M62 40c-6-6 6-10 0-16s6-10 0-16" stroke="#ff8a3d"/><path class="heat b" d="M92 40c-6-6 6-10 0-16s6-10 0-16" stroke="#ff8a3d"/><path class="heat c" d="M122 40c-6-6 6-10 0-16s6-10 0-16" stroke="#ff8a3d"/>
+  <rect x="30" y="52" width="122" height="122" rx="10" fill="#F3EFE9"/>
+  <path d="M30 93h122M30 133h122M71 52v41M112 52v41M50 93v40M92 93v40M132 93v40M71 133v41M112 133v41" stroke="#01263A" stroke-opacity=".18" stroke-width="2"/>
+  <rect x="152" y="140" width="36" height="20" rx="4" fill="#F3EFE9"/><path d="M156 160v14M184 160v14"/>
+  <rect x="72" y="100" width="38" height="30" rx="4" fill="#01263A"/>
+  <ellipse class="glow" cx="91" cy="123" rx="15" ry="7" fill="#ff8a3d" stroke="none"/>
+  <g stroke="none"><path class="fl" d="M90 128c-5-6 1-11 0-17 6 5 8 10 5 17z" fill="#ff8a3d"/><path class="fl b" d="M102 128c-5-7 1-12 0-19 7 6 9 12 5 19z" fill="#ffb347"/><path class="fl c" d="M81 128c-4-6 1-10 0-15 6 5 7 10 4 15z" fill="#ffd27a"/></g>
+</svg></div>
+        </div>
       </div>
     </div>
     <div class="grid gap-10 lg:grid-cols-2 lg:gap-20 items-center">
@@ -261,7 +297,20 @@ details[open] .chev{transform:rotate(180deg)}
         <h3 class="relative text-3xl md:text-5xl font-black text-navy tracking-tight">Öfen mit Wassertechnik</h3>
         <p class="mt-5 text-lg md:text-xl leading-relaxed text-ink/85">Ein Ofen mit Wassertechnik liefert behagliche Wärme im Raum und zusätzlich Warmwasser für Ihren Heizkreislauf.</p>
         <ul class="mt-6 space-y-3 text-lg text-navy font-semibold"><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Wärme für Pufferspeicher und Heizkreislauf</li><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Entlastet die Zentralheizung</li></ul>
-        <a href="oefen-mit-wassertechnik/" class="btn mt-8 inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal">Mehr zu Öfen mit Wassertechnik <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <div class="mt-8 flex items-end justify-between gap-6">
+          <a href="oefen-mit-wassertechnik/" class="btn inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal shrink-0">Mehr zu Öfen mit Wassertechnik <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <div class="ill w-32 md:w-44 xl:w-56 shrink-0 -mb-2 pointer-events-none" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path class="flow" d="M60 70V44h104v18" stroke="#ff8a3d"/><path class="flow back" d="M60 150v22h104v-18" stroke="#00A99D"/>
+  <rect x="22" y="70" width="76" height="96" rx="10" fill="#F3EFE9"/>
+  <rect x="34" y="84" width="52" height="46" rx="5" fill="#01263A"/>
+  <ellipse class="glow" cx="60" cy="122" rx="22" ry="9" fill="#ff8a3d" stroke="none"/>
+  <g stroke="none"><path class="fl" d="M58 128c-7-9 2-16 0-25 9 8 12 15 7 25z" fill="#ff8a3d"/><path class="fl b" d="M70 128c-5-7 1-12 0-19 7 6 9 12 5 19z" fill="#ffb347"/><path class="fl c" d="M49 128c-4-6 1-10 0-15 6 5 7 10 4 15z" fill="#ffd27a"/></g>
+  <rect x="140" y="62" width="48" height="92" rx="20" fill="#F3EFE9"/>
+  <clipPath id="tank"><rect x="142" y="64" width="44" height="88" rx="18"/></clipPath>
+  <g clip-path="url(#tank)"><path class="lvl" d="M136 100c8-5 16 5 24 0s16 5 24 0 16 5 24 0v70h-72z" fill="#00A99D" fill-opacity=".35" stroke="none"/></g>
+  <path d="M30 166v10M90 166v10"/>
+</svg></div>
+        </div>
       </div>
     </div></div>
   </div>
@@ -300,17 +349,6 @@ details[open] .chev{transform:rotate(180deg)}
 <section class="bg-navy text-white py-28 md:py-36">
   <div class="max-w-5xl mx-auto px-4">
     <p data-words class="text-3xl md:text-6xl font-black leading-[1.15] tracking-tight">Kein Problem, wir schaffen Ihnen Ihren Lieblingsplatz am Holzfeuer mit der besonderen Wohlfühlatmosphäre.</p>
-  </div>
-</section>
-<section class="py-24 md:py-32 bg-mist">
-  <div class="max-w-7xl mx-auto px-4 lg:px-6">
-    <h2 class="reveal text-3xl md:text-5xl font-black text-navy tracking-tight max-w-3xl leading-[1.1]">Beratung, Planung, Gestaltung und Ausführung aus einer Hand</h2><p class="reveal mt-5 max-w-3xl text-lg text-ink/80">Bei der Anschaffung oder Modernisierung einer Feuerstätte stellen sich viele Fragen. Wir klären sie mit Ihnen, bevor der erste Stein gesetzt wird.</p>
-    <div class="reveal hidden lg:block relative h-0.5 bg-slate-200 mt-14 -mb-8"><div class="line absolute inset-0 bg-teal"></div></div>
-    <div data-stagger class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4"><div class="tiltwrap"><div data-tilt class="h-full bg-white rounded-3xl p-8 border border-slate-200/70">
-      <span class="outline-num text-6xl font-black leading-none">01</span><h3 class="mt-6 text-xl font-extrabold text-navy">Beratung</h3><p class="mt-3 leading-relaxed text-ink/80">Wir beraten Sie bei Ihnen zu Hause oder in unseren Räumen zu Ofentyp, Heizleistung und Heizkonzept.</p></div></div><div class="tiltwrap"><div data-tilt class="h-full bg-white rounded-3xl p-8 border border-slate-200/70">
-      <span class="outline-num text-6xl font-black leading-none">02</span><h3 class="mt-6 text-xl font-extrabold text-navy">Planung</h3><p class="mt-3 leading-relaxed text-ink/80">Grundrisse, Ihre Ideen und fotorealistische Entwürfe am Computer zeigen den Ofen im Raum.</p></div></div><div class="tiltwrap"><div data-tilt class="h-full bg-white rounded-3xl p-8 border border-slate-200/70">
-      <span class="outline-num text-6xl font-black leading-none">03</span><h3 class="mt-6 text-xl font-extrabold text-navy">Angebot</h3><p class="mt-3 leading-relaxed text-ink/80">Sie erhalten ein detailliertes Angebot, über das sich reden lässt, bevor der Ofen gesetzt wird.</p></div></div><div class="tiltwrap"><div data-tilt class="h-full bg-white rounded-3xl p-8 border border-slate-200/70">
-      <span class="outline-num text-6xl font-black leading-none">04</span><h3 class="mt-6 text-xl font-extrabold text-navy">Ausführung</h3><p class="mt-3 leading-relaxed text-ink/80">Der Meister wacht über Bau, Qualität und Sauberkeit. Zum Schluss wird der Ofen angeheizt und Ihnen erklärt.</p></div></div></div>
   </div>
 </section>
 <section id="projekte" class="py-24 md:py-32 bg-sand">
@@ -439,7 +477,6 @@ details[open] .chev{transform:rotate(180deg)}
       <p class="mt-6 text-lg md:text-xl text-white/80 max-w-2xl">Vereinbaren Sie einen Beratungstermin. Wir sind für Sie da in Sachsenheim und im Großraum Ludwigsburg, Heilbronn, Pforzheim, Eppingen und Stuttgart.</p>
     </div>
     <div class="reveal grid gap-3">
-      <a href="tel:+49714712616" class="btn flex items-center justify-between rounded-2xl bg-white/5 border border-white/15 hover:bg-white hover:text-navy px-6 py-5"><span><span class="block text-sm text-white/60">Büro</span><span class="block text-2xl font-extrabold">07147 12616</span></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
       <a href="tel:+491772513759" class="btn flex items-center justify-between rounded-2xl bg-white/5 border border-white/15 hover:bg-white hover:text-navy px-6 py-5"><span><span class="block text-sm text-white/60">Handy, auch auf der Baustelle</span><span class="block text-2xl font-extrabold">0177 25 13 75 9</span></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
       <a href="kontakt/" class="btn flex items-center justify-between rounded-2xl bg-teal hover:bg-white hover:text-navy px-6 py-5 font-extrabold text-xl">Anfrage online senden <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
@@ -483,9 +520,7 @@ details[open] .chev{transform:rotate(180deg)}
       <h2 class="text-3xl md:text-5xl font-black text-navy tracking-tight">So erreichen Sie uns</h2>
       <div class="mt-6 space-y-5 text-lg">
         <p><span class="font-semibold text-navy">Wagner GmbH</span><br>Metterzimmerer Straße 36<br>74343 Sachsenheim</p>
-        <p>Telefon: <a href="tel:+49714712616" class="font-semibold text-teal hover:underline">07147 12616</a><br>
-        Handy: <a href="tel:+491772513759" class="font-semibold text-teal hover:underline">0177 25 13 75 9</a><br>
-        Telefax: 07147 12617<br>
+        <p>Handy: <a href="tel:+491772513759" class="font-semibold text-teal hover:underline">0177 25 13 75 9</a><br>
         E-Mail: <a href="mailto:wagner-ofenbau@gmx.de" class="text-teal hover:underline">wagner-ofenbau@gmx.de</a></p>
         <p><a href="https://www.google.com/maps/search/?api=1&query=Metterzimmerer+Stra%C3%9Fe+36+74343+Sachsenheim" class="inline-flex items-center gap-2 font-semibold text-navy underline hover:text-teal" target="_blank" rel="noopener">Route in Google Maps anzeigen</a></p>
         <div>
@@ -529,7 +564,7 @@ details[open] .chev{transform:rotate(180deg)}
         <span>Ich habe die <a href="https://wagner-ofenbau.de/datenschutz/" class="underline text-teal">Datenschutzbedingungen</a> gelesen und akzeptiert.</span>
       </label>
       <button type="submit" class="btn bg-teal hover:bg-navy text-white font-semibold rounded-full px-8 py-4 justify-self-start">Anfrage senden</button>
-      <p id="form-hinweis" hidden class="text-sm bg-mist border-l-4 border-teal p-3 rounded">Vorschau: Der Formularversand ist in diesem Entwurf noch nicht angebunden. Bitte rufen Sie bis dahin an: 07147 12616.</p>
+      <p id="form-hinweis" hidden class="text-sm bg-mist border-l-4 border-teal p-3 rounded">Vorschau: Der Formularversand ist in diesem Entwurf noch nicht angebunden. Bitte rufen Sie bis dahin an: 0177 25 13 75 9.</p>
     </form>
   </div>
 </section></main>
@@ -539,8 +574,7 @@ details[open] .chev{transform:rotate(180deg)}
     <div>
       <div class="flex items-center gap-3"><img src="images/logo_80.png" alt="" class="h-10 w-auto bg-white rounded p-1"><p class="font-extrabold text-white text-lg">Ofenbau Wagner</p></div>
       <p class="mt-5 leading-relaxed">Wagner GmbH<br>Metterzimmerer Straße 36<br>74343 Sachsenheim</p>
-      <p class="mt-4 leading-relaxed">Telefon: <a href="tel:+49714712616" class="ul hover:text-teal">07147 12616</a><br>
-      Handy: <a href="tel:+491772513759" class="ul hover:text-teal">0177 25 13 75 9</a><br>
+      <p class="mt-4 leading-relaxed">Handy: <a href="tel:+491772513759" class="ul hover:text-teal">0177 25 13 75 9</a><br>
       E-Mail: <a href="mailto:wagner-ofenbau@gmx.de" class="ul hover:text-teal">wagner-ofenbau@gmx.de</a></p>
     </div>
     <div><p class="font-bold text-white">Öfen</p><ul class="mt-4 space-y-2.5 text-sm"><li><a href="kaminoefen/" class="ul hover:text-teal">Kaminöfen</a></li><li><a href="grundoefen/" class="ul hover:text-teal">Grundöfen</a></li><li><a href="heizkamine-holz-gas/" class="ul hover:text-teal">Heizkamine Holz und Gas</a></li><li><a href="oefen-mit-wassertechnik/" class="ul hover:text-teal">Öfen mit Wassertechnik</a></li><li><a href="herde-pelletoefen/" class="ul hover:text-teal">Herde und Pelletöfen</a></li><li><a href="backoefen-grills/" class="ul hover:text-teal">Backöfen und Grills</a></li><li><a href="schornsteine-aussenkuechen/" class="ul hover:text-teal">Schornsteine und Außenküchen</a></li><li><a href="ofenbau/" class="ul hover:text-teal">Beratung und Planung</a></li></ul></div>
