@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=d89ab12d">
+<link rel="stylesheet" href="assets/site.css?v=784be729">
 <style>
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;color:#333;background:#fff;-webkit-font-smoothing:antialiased}
@@ -17,8 +17,8 @@ body{font-family:Inter,system-ui,sans-serif;color:#333;background:#fff;-webkit-f
 .reveal.is-in{opacity:1;transform:none}
 [data-stagger]>*{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 [data-stagger].is-in>*{opacity:1;transform:none}
-.wipe{clip-path:inset(0 100% 0 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
-.wipe.is-in{clip-path:inset(0 0 0 0)}
+.wipe.wipe>*{clip-path:inset(0 100% 0 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.wipe.wipe.is-in>*{clip-path:inset(0 0 0 0)}
 .w{display:inline-block;opacity:0;transform:translateY(.6em) rotate(2deg);animation:wordIn .8s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes wordIn{to{opacity:1;transform:none}}
 .word{opacity:.2;transition:opacity .35s ease}
@@ -108,7 +108,7 @@ details[open] .chev{transform:rotate(180deg)}
 @media (prefers-reduced-motion: reduce){
   *{animation:none!important;transition:none!important}
   .reveal,[data-stagger]>*{opacity:1;transform:none}
-  .wipe{clip-path:none}.w{opacity:1;transform:none}.word{opacity:1}.line{transform:none}
+  .wipe.wipe>*{clip-path:none}.w{opacity:1;transform:none}.word{opacity:1}.line{transform:none}
   .ember{display:none}
 }
 </style>
@@ -243,17 +243,7 @@ details[open] .chev{transform:rotate(180deg)}
     <h2 class="reveal text-3xl md:text-6xl font-black text-navy tracking-tight max-w-4xl leading-[1.05]">Unsere Hauptleistungen: Kaminöfen, Grundöfen und Öfen mit Wassertechnik</h2>
     <div class="mt-20 space-y-28">
     <div class="grid gap-10 lg:grid-cols-2 lg:gap-20 items-center">
-      <a href="kaminoefen/" class="wipe zoom relative block rounded-[2rem] overflow-hidden h-[340px] md:h-[520px] ">
-        <img src="images/projekte/kaminofen-wohnraum-1.jpg" alt="Kaminöfen von Ofenbau Wagner in Sachsenheim" class="w-full h-full object-cover" loading="lazy">
-      </a>
-      <div class="reveal relative">
-        <span class="outline-num absolute -top-16 -left-2 text-[7rem] font-black leading-none select-none" aria-hidden="true">01</span>
-        <h3 class="relative text-3xl md:text-5xl font-black text-navy tracking-tight">Kaminöfen</h3>
-        <p class="mt-5 text-lg md:text-xl leading-relaxed text-ink/85">Ist es Ihr Wunsch, einen Kamin einbauen zu lassen? Wir helfen Ihnen kompetent und professionell mit individuellen Lösungen.</p>
-        <ul class="mt-6 space-y-3 text-lg text-navy font-semibold"><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Beratung, detailliertes Angebot und Einbau</li><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Zum Schluss legen wir gemeinsam das erste Feuer</li></ul>
-        <div class="mt-8 flex items-end justify-between gap-6">
-          <a href="kaminoefen/" class="btn inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal shrink-0">Mehr zu Kaminöfen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-          <div class="ill w-32 md:w-44 xl:w-56 shrink-0 -mb-2 pointer-events-none" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <a href="kaminoefen/" class="reveal ill block mx-auto w-64 md:w-80 lg:w-full lg:max-w-[440px] " aria-label="Mehr zu Kaminöfen"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <path class="smoke" d="M100 30c-6-6 6-10 0-16" stroke="#607D8B"/><path class="smoke b" d="M106 32c-6-6 6-10 0-16" stroke="#607D8B"/>
   <rect x="90" y="34" width="20" height="30" rx="3"/>
   <rect x="58" y="64" width="84" height="102" rx="12" fill="#F3EFE9"/>
@@ -261,22 +251,17 @@ details[open] .chev{transform:rotate(180deg)}
   <ellipse class="glow" cx="100" cy="122" rx="26" ry="12" fill="#ff8a3d" stroke="none"/>
   <g stroke="none"><path class="fl" d="M98 132c-7-9 2-16 0-25 9 8 12 15 7 25z" fill="#ff8a3d"/><path class="fl b" d="M110 132c-5-7 1-12 0-19 7 6 9 12 5 19z" fill="#ffb347"/><path class="fl c" d="M89 132c-4-6 1-10 0-15 6 5 7 10 4 15z" fill="#ffd27a"/></g>
   <path d="M74 148h52M66 166v12M134 166v12"/>
-</svg></div>
-        </div>
+</svg></a>
+      <div class="reveal relative">
+        <span class="outline-num absolute -top-16 -left-2 text-[7rem] font-black leading-none select-none" aria-hidden="true">01</span>
+        <h3 class="relative text-3xl md:text-5xl font-black text-navy tracking-tight">Kaminöfen</h3>
+        <p class="mt-5 text-lg md:text-xl leading-relaxed text-ink/85">Ist es Ihr Wunsch, einen Kamin einbauen zu lassen? Wir helfen Ihnen kompetent und professionell mit individuellen Lösungen.</p>
+        <ul class="mt-6 space-y-3 text-lg text-navy font-semibold"><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Beratung, detailliertes Angebot und Einbau</li><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Zum Schluss legen wir gemeinsam das erste Feuer</li></ul>
+        <a href="kaminoefen/" class="btn mt-8 inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal">Mehr zu Kaminöfen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       </div>
     </div>
     <div class="grid gap-10 lg:grid-cols-2 lg:gap-20 items-center">
-      <a href="grundoefen/" class="wipe zoom relative block rounded-[2rem] overflow-hidden h-[340px] md:h-[520px] lg:order-2">
-        <img src="images/projekte/grundofen-02.jpg" alt="Grundöfen von Ofenbau Wagner in Sachsenheim" class="w-full h-full object-cover" loading="lazy">
-      </a>
-      <div class="reveal relative">
-        <span class="outline-num absolute -top-16 -left-2 text-[7rem] font-black leading-none select-none" aria-hidden="true">02</span>
-        <h3 class="relative text-3xl md:text-5xl font-black text-navy tracking-tight">Grundöfen</h3>
-        <p class="mt-5 text-lg md:text-xl leading-relaxed text-ink/85">Ein Grundofen speichert die Wärme im Schamott, Lehm oder Feuerbeton und gibt sie über viele Stunden gleichmäßig ab.</p>
-        <ul class="mt-6 space-y-3 text-lg text-navy font-semibold"><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Wärme bis zu 12 Stunden oder länger</li><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Ideal für Niedrigenergiehäuser</li></ul>
-        <div class="mt-8 flex items-end justify-between gap-6">
-          <a href="grundoefen/" class="btn inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal shrink-0">Mehr zu Grundöfen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-          <div class="ill w-32 md:w-44 xl:w-56 shrink-0 -mb-2 pointer-events-none" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <a href="grundoefen/" class="reveal ill block mx-auto w-64 md:w-80 lg:w-full lg:max-w-[440px] lg:order-2" aria-label="Mehr zu Grundöfen"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <path class="heat" d="M62 40c-6-6 6-10 0-16s6-10 0-16" stroke="#ff8a3d"/><path class="heat b" d="M92 40c-6-6 6-10 0-16s6-10 0-16" stroke="#ff8a3d"/><path class="heat c" d="M122 40c-6-6 6-10 0-16s6-10 0-16" stroke="#ff8a3d"/>
   <rect x="30" y="52" width="122" height="122" rx="10" fill="#F3EFE9"/>
   <path d="M30 93h122M30 133h122M71 52v41M112 52v41M50 93v40M92 93v40M132 93v40M71 133v41M112 133v41" stroke="#01263A" stroke-opacity=".18" stroke-width="2"/>
@@ -284,22 +269,17 @@ details[open] .chev{transform:rotate(180deg)}
   <rect x="72" y="100" width="38" height="30" rx="4" fill="#01263A"/>
   <ellipse class="glow" cx="91" cy="123" rx="15" ry="7" fill="#ff8a3d" stroke="none"/>
   <g stroke="none"><path class="fl" d="M90 128c-5-6 1-11 0-17 6 5 8 10 5 17z" fill="#ff8a3d"/><path class="fl b" d="M102 128c-5-7 1-12 0-19 7 6 9 12 5 19z" fill="#ffb347"/><path class="fl c" d="M81 128c-4-6 1-10 0-15 6 5 7 10 4 15z" fill="#ffd27a"/></g>
-</svg></div>
-        </div>
+</svg></a>
+      <div class="reveal relative">
+        <span class="outline-num absolute -top-16 -left-2 text-[7rem] font-black leading-none select-none" aria-hidden="true">02</span>
+        <h3 class="relative text-3xl md:text-5xl font-black text-navy tracking-tight">Grundöfen</h3>
+        <p class="mt-5 text-lg md:text-xl leading-relaxed text-ink/85">Ein Grundofen speichert die Wärme im Schamott, Lehm oder Feuerbeton und gibt sie über viele Stunden gleichmäßig ab.</p>
+        <ul class="mt-6 space-y-3 text-lg text-navy font-semibold"><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Wärme bis zu 12 Stunden oder länger</li><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Ideal für Niedrigenergiehäuser</li></ul>
+        <a href="grundoefen/" class="btn mt-8 inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal">Mehr zu Grundöfen <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       </div>
     </div>
     <div class="grid gap-10 lg:grid-cols-2 lg:gap-20 items-center">
-      <a href="oefen-mit-wassertechnik/" class="wipe zoom relative block rounded-[2rem] overflow-hidden h-[340px] md:h-[520px] ">
-        <img src="images/projekte/grundofen-tunnel-essen.jpg" alt="Öfen mit Wassertechnik von Ofenbau Wagner in Sachsenheim" class="w-full h-full object-cover" loading="lazy">
-      </a>
-      <div class="reveal relative">
-        <span class="outline-num absolute -top-16 -left-2 text-[7rem] font-black leading-none select-none" aria-hidden="true">03</span>
-        <h3 class="relative text-3xl md:text-5xl font-black text-navy tracking-tight">Öfen mit Wassertechnik</h3>
-        <p class="mt-5 text-lg md:text-xl leading-relaxed text-ink/85">Ein Ofen mit Wassertechnik liefert behagliche Wärme im Raum und zusätzlich Warmwasser für Ihren Heizkreislauf.</p>
-        <ul class="mt-6 space-y-3 text-lg text-navy font-semibold"><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Wärme für Pufferspeicher und Heizkreislauf</li><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Entlastet die Zentralheizung</li></ul>
-        <div class="mt-8 flex items-end justify-between gap-6">
-          <a href="oefen-mit-wassertechnik/" class="btn inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal shrink-0">Mehr zu Öfen mit Wassertechnik <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-          <div class="ill w-32 md:w-44 xl:w-56 shrink-0 -mb-2 pointer-events-none" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <a href="oefen-mit-wassertechnik/" class="reveal ill block mx-auto w-64 md:w-80 lg:w-full lg:max-w-[440px] " aria-label="Mehr zu Öfen mit Wassertechnik"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <path class="flow" d="M60 70V44h104v18" stroke="#ff8a3d"/><path class="flow back" d="M60 150v22h104v-18" stroke="#00A99D"/>
   <rect x="22" y="70" width="76" height="96" rx="10" fill="#F3EFE9"/>
   <rect x="34" y="84" width="52" height="46" rx="5" fill="#01263A"/>
@@ -309,8 +289,13 @@ details[open] .chev{transform:rotate(180deg)}
   <clipPath id="tank"><rect x="142" y="64" width="44" height="88" rx="18"/></clipPath>
   <g clip-path="url(#tank)"><path class="lvl" d="M136 100c8-5 16 5 24 0s16 5 24 0 16 5 24 0v70h-72z" fill="#00A99D" fill-opacity=".35" stroke="none"/></g>
   <path d="M30 166v10M90 166v10"/>
-</svg></div>
-        </div>
+</svg></a>
+      <div class="reveal relative">
+        <span class="outline-num absolute -top-16 -left-2 text-[7rem] font-black leading-none select-none" aria-hidden="true">03</span>
+        <h3 class="relative text-3xl md:text-5xl font-black text-navy tracking-tight">Öfen mit Wassertechnik</h3>
+        <p class="mt-5 text-lg md:text-xl leading-relaxed text-ink/85">Ein Ofen mit Wassertechnik liefert behagliche Wärme im Raum und zusätzlich Warmwasser für Ihren Heizkreislauf.</p>
+        <ul class="mt-6 space-y-3 text-lg text-navy font-semibold"><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Wärme für Pufferspeicher und Heizkreislauf</li><li class="flex items-start gap-3"><span class="mt-0.5 w-7 h-7 rounded-full bg-teal/10 text-teal grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Entlastet die Zentralheizung</li></ul>
+        <a href="oefen-mit-wassertechnik/" class="btn mt-8 inline-flex items-center gap-2 rounded-full bg-navy text-white font-bold px-7 py-4 hover:bg-teal">Mehr zu Öfen mit Wassertechnik <span class="arr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       </div>
     </div></div>
   </div>
@@ -607,6 +592,10 @@ document.querySelectorAll('.reveal,.wipe,[data-stagger]').forEach(el => {
   if (el.hasAttribute('data-stagger')) [...el.children].forEach((c, i) => c.style.transitionDelay = (i * 90) + 'ms');
   reduce ? el.classList.add('is-in') : rio.observe(el);
 });
+
+// Header-Inhalte sofort einblenden, nicht erst beim Scrollen (sonst fehlt auf kleinen Bildschirmen der Anfrage-Button)
+const firstSec = document.querySelector('main > section');
+if (firstSec) setTimeout(() => firstSec.querySelectorAll('.reveal,[data-stagger]').forEach(el => el.classList.add('is-in')), 60);
 
 // Fortschrittsbalken, Header, Parallax, Wort-Statement
 const bar = document.getElementById('progress');
